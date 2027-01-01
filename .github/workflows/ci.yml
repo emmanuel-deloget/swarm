@@ -210,7 +210,7 @@ jobs:
       # Pinned on purpose: a new golangci-lint release can enable checks that
       # turn the build red without a line of this code changing. Bump it
       # deliberately, run it locally, fix, commit.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2
 
